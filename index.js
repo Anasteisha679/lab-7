@@ -129,7 +129,7 @@ document.addEventListener("DOMContentLoaded", () => {
     isEditing = false;
     currentEditId = null;
     form.reset();
-    submitBtn.innerHTML = `<svg class="btn__icon"><use href="img/sprite.svg#icon-save"></use></svg> <span class="btn__text">Додати задачу</span>`;
+    submitBtn.innerHTML = `<svg class="btn__icon"><use href="sprite.svg#icon-save"></use></svg> <span class="btn__text">Додати задачу</span>`;
     submitBtn.classList.remove("btn--edit");
     submitBtn.classList.add("btn--primary");
   }
@@ -199,7 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
       let deadline = card.querySelector(".task-card__deadline").textContent;
       form.elements["deadline"].value = deadline === "Без дати" ? "" : deadline;
 
-      submitBtn.innerHTML = `<svg class="btn__icon"><use href="img/sprite.svg#icon-edit"></use></svg> <span class="btn__text">Зберегти зміни</span>`;
+      submitBtn.innerHTML = `<svg class="btn__icon"><use href="sprite.svg#icon-edit"></use></svg> <span class="btn__text">Зберегти зміни</span>`;
       submitBtn.classList.remove("btn--primary");
       submitBtn.classList.add("btn--edit");
       form.scrollIntoView({ behavior: "smooth" });
